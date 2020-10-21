@@ -1,4 +1,4 @@
-# Analisis de los Requisitos
+# Análisis de los Requisitos
 Dentro del analisis de requisistos tenemos que diferenciar entre requisitos funcionales, no funcionales y de información
 Los requisitos funcionales seria las funciones que tendria nuestra aplicación
 Los no funcionales serian aquellos los que no requieran de tener una funcion en nuestra aplicacion
@@ -20,3 +20,8 @@ Los requisitos de información seria la informacion sensible que podriamos guard
 ## Requisitos de Información
 * RI1 De los vinos guardaremos su código de barras, su nombre y su bodega geolocalizada
 * RI2 De los usuarios guardaremos su nombre de usuario, su nombre y su fecha de nacimiento, ademas de la localización en la cual añadió el vino en cuestión.
+# Análisis de escenarios
+Vamos a analizar los actores y los posibles escenarios que se presentaran en la aplicación
+El actor que hemos encontrado en esta aplicación seria el Usuario y el Usuario no registrado, estos tomarían tomaría relación con los siguientes casos de uso
+## Inicio de la aplicación
+Cuando el usuario inicie la aplicación podrá registrarse en caso de ser Usuario no registrado o Iniciar Sesión en caso de estar registrado
