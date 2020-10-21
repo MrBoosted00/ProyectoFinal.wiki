@@ -1,1 +1,22 @@
-asd
+# Analisis de los Requisitos
+Dentro del analisis de requisistos tenemos que diferenciar entre requisitos funcionales, no funcionales y de información
+Los requisitos funcionales seria las funciones que tendria nuestra aplicación
+Los no funcionales serian aquellos los que no requieran de tener una funcion en nuestra aplicacion
+Los requisitos de información seria la informacion sensible que podriamos guardar
+## Requisitos Funcionales
+* RF1 Debe tener una línea de tiempo donde ver los vinos valorados
+* RF2 Tendremos un mapa donde tener geolocalizadas las bodegas con sus vinos
+* RF3 Usaremos al cámara para subir una foto o haremos uso de la galería
+* RF4 Tendremos un sistema que escaneara el código de barras del vino, lo cual nos llevara a su ficha si esta creado para poner nuestra valoración, o nos llevara a una ficha para añadirlo en caso de que no este
+* RF5 Podremos agregar usuarios  mediante código Qr o buscando su nombre
+* RF6 El sistema de creación de cuentras podrá ser propio y deberá añadir los sistemas de autorización de Google y Twitter
+* RF7 Almacenaremos los datos remotamente en un servidor en una base de datos no relacional
+* RF8 Haremos uso de una API REST para acceder al almacenamiento
+## Requisitos No Funcionales
+* RNF1 Compatibilidad- la aplicación debe ser compatible en cualquier dispositivo móvil que utilizemos.
+* RNF2 Utilizaremos Kotlin como lenguaje para la aplicación móvil, haremos uso de Kotlin native para que pueda ser compatible con IOS
+* RNF3 El uso de la API REST lo realizaremos mediante SpringBoot
+* RNF4 Utilizaremos Firebase para la autorización
+## Requisitos de Información
+* RI1 De los vinos guardaremos su código de barras, su nombre y su bodega geolocalizada
+* RI2 De los usuarios guardaremos su nombre de usuario, su nombre y su fecha de nacimiento, ademas de la localización en la cual añadió el vino en cuestión.
