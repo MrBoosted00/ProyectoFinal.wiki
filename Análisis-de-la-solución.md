@@ -25,3 +25,13 @@ Vamos a analizar los actores y los posibles escenarios que se presentaran en la 
 El actor que hemos encontrado en esta aplicación seria el Usuario y el Usuario no registrado, estos tomarían tomaría relación con los siguientes casos de uso
 ## Inicio de la aplicación
 Cuando el usuario inicie la aplicación podrá registrarse en caso de ser Usuario no registrado o Iniciar Sesión en caso de estar registrado
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Diagramas/Diagrama%20de%20inicio%20de%20aplicacion.png)
+## Caso de uso: Pantalla de inicio
+Cuando el usuario se registre o inicie sesión en la aplicación le aparecerá la pantalla de inicio donde tendrá varios posibles casos de uso a los que acceder
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Diagramas/Diagrama%20de%20pantalla%20de%20inicio.png)
+## Caso de uso: Búsqueda del usuario
+Este caso se dará cuando el usuario quiera Buscar, podrá buscar por hashtag, por vino o por usuario.
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Diagramas/Diagrama%20de%20busqueda.png)
+## Caso de uso: Escaneo de código
+A la hora de escanear un código el usuario podrá escanear un código QR para ver el perfil de otro usuario y agregarlo si así lo desea o podrá consultar un vino que haya escaneado mediante el escaneo de su código de barras, en caso de que este vino no exista le aparecerá una ventana para añadir el vino
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Diagramas/Diagrama%20Usuario%20escaneo%20codigos.png)
