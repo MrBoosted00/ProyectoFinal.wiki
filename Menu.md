@@ -1,1 +1,0 @@
-1. [Presentacion del proyecto](https://github.com/MrBoosted00/ProyectoFinal/wiki/Presentaci%C3%B3n-del-proyecto)
