@@ -25,6 +25,7 @@ Vamos a analizar los actores y los posibles escenarios que se presentaran en la 
 El actor que hemos encontrado en esta aplicación seria el Usuario y el Usuario no registrado, estos tomarían tomaría relación con los siguientes casos de uso
 ## Inicio de la aplicación
 Cuando el usuario inicie la aplicación podrá registrarse en caso de ser Usuario no registrado o Iniciar Sesión en caso de estar registrado
+
 ![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Diagramas/Diagrama%20de%20inicio%20de%20aplicacion.png)
 ## Caso de uso: Pantalla de inicio
 Cuando el usuario se registre o inicie sesión en la aplicación le aparecerá la pantalla de inicio donde tendrá varios posibles casos de uso a los que acceder
