@@ -3,4 +3,14 @@ además de cual enlaza con cual. Para ello utilizaremos capturas que hemos ido r
 claro a la hora de programarlo y a la hora de que el cliente vea su producto final.
 A continuacion Vamos a mostrar las distintas pantallas que utilizaremos en la aplicacion.
 ### Splash screen
-![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Splash.png) sdasadadasd
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Splash.png)
+### Login
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Login.png)
+### Registro
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Registro.png)
+### Recuperar contraseña
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Recuperar pass.png)
+### Inicio
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Menu.png)
+### Añadir Vino
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Ficha creacion vino.png)
