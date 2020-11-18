@@ -9,8 +9,20 @@ A continuacion Vamos a mostrar las distintas pantallas que utilizaremos en la ap
 ### Registro
 ![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Registro.png)
 ### Recuperar contraseña
-![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Recuperar pass.png)
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Recuperar_pass.png)
 ### Inicio
 ![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Menu.png)
 ### Añadir Vino
-![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Ficha creacion vino.png)
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Ficha_creacion_vino.png)
+### Busqueda
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Busqueda.png)
+### Ficha vino
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Ficha_vino.png)
+### Mapa Bodega
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Mapa.png)
+### Perfil
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Perfil.png)
+### Modificar Perfil
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Modificar_Perfil.png)
+### Codigo QR
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/codigo_qr.png)
