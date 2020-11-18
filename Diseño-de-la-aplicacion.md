@@ -3,4 +3,4 @@ además de cual enlaza con cual. Para ello utilizaremos capturas que hemos ido r
 claro a la hora de programarlo y a la hora de que el cliente vea su producto final.
 A continuacion Vamos a mostrar las distintas pantallas que utilizaremos en la aplicacion.
 ### Splash screen
-![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Splash.png)
+![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Documentacion/Capturas%20dise%C3%B1o/Splash.png) sdasadadasd
