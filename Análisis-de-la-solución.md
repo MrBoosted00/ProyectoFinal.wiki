@@ -28,7 +28,7 @@ Cuando el usuario inicie la aplicación podrá registrarse en caso de ser Usuari
 
 ![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Diagramas/Diagrama%20de%20inicio%20de%20aplicacion.png)
 ## Caso de uso: Perfil de usuario
-Se dara cuando el usuario acceda a su perfil
+Se dará cuando el usuario acceda a su perfil
 ![](https://github.com/MrBoosted00/ProyectoFinal/blob/master/Diagramas/Perfil.png)
 ## Caso de uso: Pantalla de inicio
 Cuando el usuario se registre o inicie sesión en la aplicación le aparecerá la pantalla de inicio donde tendrá varios posibles casos de uso a los que acceder
